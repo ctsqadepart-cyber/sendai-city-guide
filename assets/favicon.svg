@@ -1,0 +1,5 @@
+<!-- 以城郭屋頂為意象的仙台導覽圖示。 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <rect x="1" y="1" width="46" height="46" rx="13" fill="#f2c287"/>
+  <path d="M24 7 12 17h24L24 7Zm-6 10v8m12-8v8m-6-8v8m-7-2-8 6h30l-8-6m-17 6v9m20-9v9m-14-9v9m8-9v9M7 39h34" fill="none" stroke="#352b2a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

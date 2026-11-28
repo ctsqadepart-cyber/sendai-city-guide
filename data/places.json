@@ -1,0 +1,1016 @@
+{
+  "title": "宮城・仙台",
+  "overview": {
+    "center": [
+      140.817,
+      38.305
+    ],
+    "span": 41000,
+    "depth": 29400
+  },
+  "areas": [
+    {
+      "id": "aoba",
+      "names": {
+        "zh-Hant": "青葉區",
+        "ja": "青葉区",
+        "en": "Aoba Ward"
+      },
+      "marker": [
+        140.83,
+        38.274
+      ],
+      "mode": "aerial",
+      "stops": [
+        "aoba-castle",
+        "zuihoden",
+        "jozenji",
+        "osaki"
+      ],
+      "view": {
+        "center": [
+          140.857057,
+          38.261723
+        ],
+        "span": 2982,
+        "depth": 3595
+      },
+      "segments": [
+        [
+          [
+            140.856785,
+            38.253276
+          ],
+          [
+            140.864877,
+            38.250909
+          ]
+        ],
+        [
+          [
+            140.864877,
+            38.250909
+          ],
+          [
+            140.869113,
+            38.265616
+          ]
+        ],
+        [
+          [
+            140.869113,
+            38.265616
+          ],
+          [
+            140.845001,
+            38.272537
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "miyagino",
+      "names": {
+        "zh-Hant": "宮城野區",
+        "ja": "宮城野区",
+        "en": "Miyagino Ward"
+      },
+      "marker": [
+        140.952,
+        38.283
+      ],
+      "mode": "aerial",
+      "stops": [
+        "tsutsujigaoka",
+        "rakuten",
+        "aquarium"
+      ],
+      "view": {
+        "center": [
+          140.9386,
+          38.264127
+        ],
+        "span": 9440,
+        "depth": 2671
+      },
+      "segments": [
+        [
+          [
+            140.89626,
+            38.260437
+          ],
+          [
+            140.9025,
+            38.256583
+          ]
+        ],
+        [
+          [
+            140.9025,
+            38.256583
+          ],
+          [
+            140.98094,
+            38.27167
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "wakabayashi",
+      "names": {
+        "zh-Hant": "若林區",
+        "ja": "若林区",
+        "en": "Wakabayashi Ward"
+      },
+      "marker": [
+        140.961,
+        38.224
+      ],
+      "mode": "aerial",
+      "stops": [
+        "yakushido",
+        "arai",
+        "arahama"
+      ],
+      "view": {
+        "center": [
+          140.941632,
+          38.236814
+        ],
+        "span": 8713,
+        "depth": 4629
+      },
+      "segments": [
+        [
+          [
+            140.9027,
+            38.25129
+          ],
+          [
+            140.948613,
+            38.244967
+          ]
+        ],
+        [
+          [
+            140.948613,
+            38.244967
+          ],
+          [
+            140.980564,
+            38.222338
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "taihaku",
+      "names": {
+        "zh-Hant": "太白區",
+        "ja": "太白区",
+        "en": "Taihaku Ward"
+      },
+      "marker": [
+        140.709,
+        38.229
+      ],
+      "mode": "aerial",
+      "stops": [
+        "yagiyama",
+        "rairei",
+        "akiu-falls"
+      ],
+      "view": {
+        "center": [
+          140.722749,
+          38.250039
+        ],
+        "span": 25986,
+        "depth": 7557
+      },
+      "segments": [
+        [
+          [
+            140.842676,
+            38.243557
+          ],
+          [
+            140.728337,
+            38.225194
+          ]
+        ],
+        [
+          [
+            140.728337,
+            38.225194
+          ],
+          [
+            140.602821,
+            38.274883
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "izumi",
+      "names": {
+        "zh-Hant": "泉區",
+        "ja": "泉区",
+        "en": "Izumi Ward"
+      },
+      "marker": [
+        140.813,
+        38.362
+      ],
+      "mode": "aerial",
+      "stops": [
+        "nanakita",
+        "yurtec",
+        "izumigatake"
+      ],
+      "view": {
+        "center": [
+          140.795943,
+          38.36534
+        ],
+        "span": 18735,
+        "depth": 13586
+      },
+      "segments": [
+        [
+          [
+            140.880303,
+            38.31915
+          ],
+          [
+            140.881868,
+            38.31916
+          ]
+        ],
+        [
+          [
+            140.881868,
+            38.31916
+          ],
+          [
+            140.710018,
+            38.411529
+          ]
+        ]
+      ]
+    }
+  ],
+  "photoCredits": {
+    "aoba-castle": {
+      "file": "aoba-castle.webp",
+      "title": "Cityscape from Sendai Castle 20251221d.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Cityscape_from_Sendai_Castle_20251221d.jpg",
+      "author": "掬茶",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": {
+        "zh-Hant": "從仙台城跡地勢較高處俯瞰市區",
+        "ja": "仙台城跡の高台から望む仙台市街",
+        "en": "Looking across central Sendai from the elevated castle site"
+      }
+    },
+    "aoba-castle-statue": {
+      "file": "aoba-castle-statue.webp",
+      "title": "Statue-of-Date-Masamune-in-Aobayama-Park-Sendai-2016.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Statue-of-Date-Masamune-in-Aobayama-Park-Sendai-2016.jpg",
+      "author": "Statue: Tōru Komuro (d. 18 June 1953) / Photo: foooomio",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "alt": {
+        "zh-Hant": "仙台城跡青葉山公園的伊達政宗騎馬像",
+        "ja": "仙台城跡の青葉山公園に立つ伊達政宗騎馬像",
+        "en": "The equestrian statue of Date Masamune at the Sendai Castle site"
+      }
+    },
+    "zuihoden": {
+      "file": "zuihoden.webp",
+      "title": "Zuiho-den 20230806.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Zuiho-den_20230806.jpg",
+      "author": "掬茶",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": {
+        "zh-Hant": "瑞鳳殿正面的石階、彩繪雕飾與七夕彩帶",
+        "ja": "瑞鳳殿正面の石段、色彩豊かな装飾、七夕飾り",
+        "en": "The front steps, ornamental carvings and colorful Tanabata streamers at Zuihoden Mausoleum"
+      }
+    },
+    "jozenji": {
+      "file": "jozenji.webp",
+      "title": "Jozenji-dori 2022.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jozenji-dori_2022.jpg",
+      "author": "掬茶",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": {
+        "zh-Hant": "定禪寺通兩側的櫸樹與中央綠徑",
+        "ja": "定禅寺通のケヤキ並木と中央緑道",
+        "en": "The zelkova canopy and central greenway of Jozenji-dori"
+      }
+    },
+    "jozenji-night": {
+      "file": "jozenji-night.webp",
+      "title": "Sendai Pageant of Starlight 2025a.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sendai_Pageant_of_Starlight_2025a.jpg",
+      "author": "掬茶",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": {
+        "zh-Hant": "仙台光之樂章期間點亮的定禪寺通",
+        "ja": "SENDAI光のページェントで照らされた定禅寺通",
+        "en": "Illuminated Jozenji-dori during the Sendai Pageant of Starlight"
+      },
+      "time": "night"
+    },
+    "osaki": {
+      "file": "osaki.webp",
+      "title": "Osakimachimangu.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Osakimachimangu.JPG",
+      "author": "ジダネ",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "alt": {
+        "zh-Hant": "大崎八幡宮拜殿正面",
+        "ja": "大崎八幡宮の拝殿正面",
+        "en": "The front of the worship hall at Osaki Hachimangu Shrine"
+      }
+    },
+    "tsutsujigaoka": {
+      "file": "tsutsujigaoka.webp",
+      "title": "Tsutsujigaoka Park in the cherry blossom season.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tsutsujigaoka_Park_in_the_cherry_blossom_season.jpg",
+      "author": "Kimon Berlin",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt": {
+        "zh-Hant": "春日榴岡公園綻放的櫻花",
+        "ja": "春の榴岡公園に咲く桜",
+        "en": "Cherry blossoms in Tsutsujigaoka Park in spring"
+      }
+    },
+    "rakuten": {
+      "file": "rakuten.webp",
+      "title": "Rakuten Mobile Park Miyagi Inside.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rakuten_Mobile_Park_Miyagi_Inside.jpg",
+      "author": "Hotta Akahane",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "alt": {
+        "zh-Hant": "宮城球場的棒球場地與觀眾席",
+        "ja": "宮城球場のグラウンドと観客席",
+        "en": "The baseball field and stands at Miyagi Baseball Stadium"
+      }
+    },
+    "aquarium": {
+      "file": "aquarium.webp",
+      "title": "Sendai Unino-mori Aquarium 2015-07.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Sendai_Unino-mori_Aquarium_2015-07.JPG",
+      "author": "Kinori",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": {
+        "zh-Hant": "仙台海洋森林水族館的建築外觀",
+        "ja": "仙台うみの杜水族館の建物外観",
+        "en": "Exterior of Sendai Umino-Mori Aquarium"
+      }
+    },
+    "yakushido": {
+      "file": "yakushido.webp",
+      "title": "Mutsu Kokubunji Yakushido in 2008.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mutsu_Kokubunji_Yakushido_in_2008.jpg",
+      "license": "Public domain",
+      "author": "Kinori",
+      "licenseUrl": null,
+      "alt": {
+        "zh-Hant": "陸奧國分寺藥師堂正面",
+        "ja": "陸奥国分寺薬師堂の正面",
+        "en": "The front of Mutsu Kokubunji Yakushidō"
+      }
+    },
+    "arai": {
+      "file": "arai.webp",
+      "title": "Arai Station (Sendai) 202512.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Arai_Station_(Sendai)_202512.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "掬茶",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": {
+        "zh-Hant": "仙台 3.11 紀念交流館所在的荒井站外觀",
+        "ja": "せんだい3.11メモリアル交流館が入る荒井駅の外観",
+        "en": "Arai Station, home of the Sendai 3.11 Memorial Community Center"
+      }
+    },
+    "arahama": {
+      "file": "arahama.webp",
+      "title": "仙台市立荒浜小学校.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%BB%99%E5%8F%B0%E5%B8%82%E7%AB%8B%E8%8D%92%E6%B5%9C%E5%B0%8F%E5%AD%A6%E6%A0%A1.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "立石知己",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": {
+        "zh-Hant": "作為震災遺構保存的仙台市立荒濱小學校舍",
+        "ja": "震災遺構として保存された仙台市立荒浜小学校の校舎",
+        "en": "Arahama Elementary School preserved as an earthquake memorial"
+      }
+    },
+    "arahama-alt-1": {
+      "file": "arahama-alt-1.webp",
+      "title": "荒浜小学校(2021年8月).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%8D%92%E6%B5%9C%E5%B0%8F%E5%AD%A6%E6%A0%A1(2021%E5%B9%B48%E6%9C%88).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "The in Door",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": {
+        "zh-Hant": "仙台市立荒濱小學的震災遺構校舍",
+        "ja": "震災遺構の仙台市立荒浜小学校の校舎",
+        "en": "Former Arahama Elementary School, preserved after the earthquake"
+      }
+    },
+    "yagiyama": {
+      "file": "yagiyama.webp",
+      "title": "Yagiyama Zoological Park(West Gate) 2022.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Yagiyama_Zoological_Park(West_Gate)_2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "掬茶",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": {
+        "zh-Hant": "仙台市八木山動物園西門",
+        "ja": "仙台市八木山動物公園の西門",
+        "en": "The west gate of Sendai Yagiyama Zoological Park"
+      }
+    },
+    "rairei": {
+      "file": "rairei.webp",
+      "title": "211028 Rairaikyo Sendai Miyagi pref Japan07s3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:211028_Rairaikyo_Sendai_Miyagi_pref_Japan07s3.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "663highland",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": {
+        "zh-Hant": "磊磊峽的岩壁與河谷",
+        "ja": "磊々峡の岩壁と渓谷",
+        "en": "Rock walls and river valley at Rairaikyō Gorge"
+      }
+    },
+    "akiu-falls": {
+      "file": "akiu-falls.webp",
+      "title": "Akiu Otaki 201509b.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Akiu_Otaki_201509b.jpg",
+      "license": "CC BY 3.0",
+      "author": "Tak1701d",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "alt": {
+        "zh-Hant": "秋保大瀑布從岩壁落下",
+        "ja": "岩壁を流れ落ちる秋保大滝",
+        "en": "Akiu Great Falls pouring over a rock face"
+      }
+    },
+    "nanakita": {
+      "file": "nanakita.webp",
+      "title": "Nanakitakoen-sendai2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nanakitakoen-sendai2.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Asenas10",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": {
+        "zh-Hant": "泉區七北田公園",
+        "ja": "泉区の七北田公園",
+        "en": "Nanakita Park in Izumi Ward"
+      }
+    },
+    "yurtec": {
+      "file": "yurtec.webp",
+      "title": "Sendai-Stadion 2019 Inside.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sendai-Stadion_2019_Inside.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Conaly",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": {
+        "zh-Hant": "Yurtec 仙台體育場內的球場與看臺",
+        "ja": "ユアテックスタジアム仙台のピッチと客席",
+        "en": "Pitch and stands inside Yurtec Stadium Sendai"
+      }
+    },
+    "izumigatake": {
+      "file": "izumigatake.webp",
+      "title": "Top of Izumigatake.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Top_of_Izumigatake.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "ChiefHira",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": {
+        "zh-Hant": "泉岳山頂",
+        "ja": "泉ヶ岳の山頂",
+        "en": "Summit of Mount Izumigatake"
+      }
+    }
+  },
+  "stops": [
+    {
+      "id": "aoba-castle",
+      "area": "aoba",
+      "coordinates": [
+        140.856785,
+        38.253276
+      ],
+      "source": "https://discoversendai.travel/places/site-of-sendai-castle/",
+      "thumbnail": "aoba-castle-thumb.webp",
+      "photos": [
+        "aoba-castle",
+        "aoba-castle-statue"
+      ],
+      "zh-Hant": {
+        "name": "仙台城跡（青葉城）",
+        "type": "城郭史跡",
+        "subtitle": "從青葉山俯瞰城下町",
+        "story": "伊達政宗以青葉山的高地和廣瀨川為屏障，在此建立仙台城。走到本丸廣場的騎馬像附近，可看見城下町延伸成今日市街，並從石垣理解城郭如何利用山勢。"
+      },
+      "ja": {
+        "name": "仙台城跡（青葉城）",
+        "type": "城郭史跡",
+        "subtitle": "青葉山から城下町を見渡す",
+        "story": "伊達政宗は青葉山の高台と広瀬川を天然の守りとして、ここに仙台城を築きました。本丸広場の騎馬像の近くから城下町の先に広がる現在の市街地を見渡せます。石垣にも地形を生かした築城の工夫が残ります。"
+      },
+      "en": {
+        "name": "Site of Sendai Castle (Aoba Castle)",
+        "type": "Castle ruins",
+        "subtitle": "Look out over the former castle town",
+        "story": "Date Masamune built his castle on Aobayama, using the high ground and the Hirose River as natural defenses. Near his equestrian statue, the old castle town opens into the modern city. The stone walls show how the castle used the terrain."
+      }
+    },
+    {
+      "id": "zuihoden",
+      "area": "aoba",
+      "coordinates": [
+        140.864877,
+        38.250909
+      ],
+      "source": "https://www.zuihoden.com/en/info/",
+      "thumbnail": "zuihoden-thumb.webp",
+      "photos": [
+        "zuihoden"
+      ],
+      "zh-Hant": {
+        "name": "瑞鳳殿",
+        "type": "歷史建築",
+        "subtitle": "杉林中的伊達政宗靈廟",
+        "story": "沿著杉林中的石階拾級而上，就到伊達政宗的靈廟瑞鳳殿。原建築在戰火中燒毀，今日的重建殿堂以鮮明的色彩和雕飾呈現桃山時代風格。"
+      },
+      "ja": {
+        "name": "瑞鳳殿",
+        "type": "歴史建築",
+        "subtitle": "杉木立に囲まれた伊達政宗の霊廟",
+        "story": "杉木立の石段を上ると、伊達政宗の霊廟である瑞鳳殿に着きます。戦災で焼失した建物は再建され、鮮やかな色彩と彫刻に桃山時代の様式が表れています。"
+      },
+      "en": {
+        "name": "Zuihoden Mausoleum",
+        "type": "Historic architecture",
+        "subtitle": "Date Masamune’s mausoleum among cedars",
+        "story": "Stone steps through the cedars lead to the mausoleum of Date Masamune. The original was lost in wartime. Its reconstruction brings back the vivid colors and carvings associated with Momoyama-period architecture."
+      }
+    },
+    {
+      "id": "jozenji",
+      "area": "aoba",
+      "coordinates": [
+        140.869113,
+        38.265616
+      ],
+      "source": "https://www.city.sendai.jp/kekan/jigyosha/taisaku/kenchiku/toshikekan/toshikekan/viewpoint/aoba.html",
+      "thumbnail": "jozenji-thumb.webp",
+      "photos": [
+        "jozenji",
+        "jozenji-night"
+      ],
+      "zh-Hant": {
+        "name": "定禪寺通",
+        "type": "城市林蔭道",
+        "subtitle": "櫸樹與雕塑之間的散步道",
+        "story": "高大的櫸樹沿定禪寺通成排伸展，中央步道設有雕塑與休憩空間。從初夏新綠到秋葉，再到冬季點燈，這條街讓人感受到「森林之都」的季節變化。"
+      },
+      "ja": {
+        "name": "定禅寺通",
+        "type": "並木道",
+        "subtitle": "ケヤキと彫刻の間を歩く",
+        "story": "大きなケヤキが通りに沿って並び、中央の緑道に彫刻や休憩できる場所があります。初夏の新緑、秋の紅葉、冬のライトアップと、杜の都の季節を感じられる通りです。"
+      },
+      "en": {
+        "name": "Jozenji-dori Avenue",
+        "type": "Tree-lined avenue",
+        "subtitle": "A walk between zelkova trees and sculptures",
+        "story": "Tall zelkova trees flank an avenue with a central promenade, sculptures and places to rest. Spring greenery, autumn foliage and winter illuminations give this stretch of the City of Trees a changing character."
+      },
+      "nightPhoto": "jozenji-night"
+    },
+    {
+      "id": "osaki",
+      "area": "aoba",
+      "coordinates": [
+        140.845001,
+        38.272537
+      ],
+      "source": "https://www.osakihachimangu.com/visit/",
+      "thumbnail": "osaki-thumb.webp",
+      "photos": [
+        "osaki"
+      ],
+      "zh-Hant": {
+        "name": "大崎八幡宮",
+        "type": "神社・國寶",
+        "subtitle": "黑漆社殿上的金彩與雕飾",
+        "story": "大崎八幡宮由伊達政宗營建。穿過鳥居走上石階，可見黑漆、金飾和彩繪相映的社殿。它保留了桃山時代末期的建築風格，並列為日本國寶。"
+      },
+      "ja": {
+        "name": "大崎八幡宮",
+        "type": "神社・国宝",
+        "subtitle": "黒漆に映える金具と彫刻",
+        "story": "伊達政宗が造営した神社です。鳥居を抜けて石段を上ると、黒漆に金具や彩色が映える社殿が見えてきます。桃山時代末期の建築様式を伝える国宝です。"
+      },
+      "en": {
+        "name": "Osaki Hachimangu Shrine",
+        "type": "Shrine and National Treasure",
+        "subtitle": "Gold fittings against black lacquer",
+        "story": "Date Masamune commissioned the shrine. Beyond the torii and stone stairs, gold fittings and painted details stand out against black lacquer. The shrine buildings preserve late Momoyama-period architecture and are designated a National Treasure."
+      }
+    },
+    {
+      "id": "tsutsujigaoka",
+      "area": "miyagino",
+      "coordinates": [
+        140.89626,
+        38.260437
+      ],
+      "source": "https://www.city.sendai.jp/kekan/jigyosha/taisaku/kenchiku/toshikekan/toshikekan/viewpoint/miyagino.html",
+      "thumbnail": "tsutsujigaoka-thumb.webp",
+      "photos": [
+        "tsutsujigaoka"
+      ],
+      "zh-Hant": {
+        "name": "榴岡公園",
+        "type": "城市公園",
+        "subtitle": "由櫻花、噴泉與草地構成的公園",
+        "story": "榴岡公園位於仙台站東側。春天的枝垂櫻是代表景致，平日則可沿步道走過噴泉和草地。園內的舊兵舍與歷史民俗資料館也保留了這片土地的另一段歷史。"
+      },
+      "ja": {
+        "name": "榴岡公園",
+        "type": "都市公園",
+        "subtitle": "桜と噴水、芝生の広場",
+        "story": "仙台駅の東に広がる公園です。春のシダレザクラが名物で、普段は噴水や芝生の周りを散策できます。園内の旧兵舎を活用した歴史民俗資料館も、土地の歴史を伝えています。"
+      },
+      "en": {
+        "name": "Tsutsujigaoka Park",
+        "type": "City park",
+        "subtitle": "Cherry blossoms, fountains and open lawns",
+        "story": "East of Sendai Station, the park is known for weeping cherry trees in spring. Its paths lead past fountains and lawns, while former barracks now housing the history and folklore museum recall another chapter of the site’s past."
+      }
+    },
+    {
+      "id": "rakuten",
+      "area": "miyagino",
+      "coordinates": [
+        140.9025,
+        38.256583
+      ],
+      "source": "https://www.rakuteneagles.jp/stadium/",
+      "thumbnail": "rakuten-thumb.webp",
+      "photos": [
+        "rakuten"
+      ],
+      "zh-Hant": {
+        "name": "宮城球場",
+        "type": "棒球場",
+        "subtitle": "宮城野原的職棒看台",
+        "story": "這座球場是東北樂天金鷲的主場，2026 年起使用「楽天モバイル 最強パーク宮城」的冠名。從球場周邊可看到看台、外野及球迷活動空間如何連接。"
+      },
+      "ja": {
+        "name": "宮城球場",
+        "type": "野球場",
+        "subtitle": "宮城野原のプロ野球スタンド",
+        "story": "東北楽天ゴールデンイーグルスの本拠地で、2026年からの愛称は「楽天モバイル 最強パーク宮城」です。球場の周囲からスタンド、外野、ファンが集まる広場のつながりが見えてきます。"
+      },
+      "en": {
+        "name": "Miyagi Baseball Stadium",
+        "type": "Baseball stadium",
+        "subtitle": "Professional baseball in Miyaginohara",
+        "story": "Home to the Tohoku Rakuten Golden Eagles, the stadium adopted the sponsored name Rakuten Mobile Saikyo Park Miyagi in 2026. Its surroundings connect the stands and outfield with places for fans to gather."
+      }
+    },
+    {
+      "id": "aquarium",
+      "area": "miyagino",
+      "coordinates": [
+        140.98094,
+        38.27167
+      ],
+      "source": "https://www.uminomori.jp/umino/",
+      "thumbnail": "aquarium-thumb.webp",
+      "photos": [
+        "aquarium"
+      ],
+      "zh-Hant": {
+        "name": "仙台海洋森林水族館",
+        "type": "水族館",
+        "subtitle": "從海港走進東北的海中世界",
+        "story": "水族館位於仙台港附近。大型水槽以三陸海域為主題，能觀察魚群如何成群游動。室內展區也介紹河川和海岸生物。"
+      },
+      "ja": {
+        "name": "仙台うみの杜水族館",
+        "type": "水族館",
+        "subtitle": "港の近くで東北の海を知る",
+        "story": "仙台港近くの水族館です。三陸の海を題材にした大水槽では、魚が群れをなして泳ぐ様子を観察できます。館内には川や海岸にすむ生き物の展示もあります。"
+      },
+      "en": {
+        "name": "Sendai Umino-Mori Aquarium",
+        "type": "Aquarium",
+        "subtitle": "Meet Tohoku’s marine life near the port",
+        "story": "This aquarium stands near the Port of Sendai. A large tank inspired by the Sanriku sea shows fish moving in schools. Other exhibits introduce life in rivers and along the coast."
+      }
+    },
+    {
+      "id": "yakushido",
+      "area": "wakabayashi",
+      "coordinates": [
+        140.9027,
+        38.25129
+      ],
+      "source": "https://www.city.sendai.jp/ryokuchihozen/reiwa100sen/ichiran/059.html",
+      "thumbnail": "yakushido-thumb.webp",
+      "photos": [
+        "yakushido"
+      ],
+      "zh-Hant": {
+        "name": "陸奧國分寺藥師堂",
+        "type": "寺院史跡",
+        "subtitle": "奈良時代寺址上的桃山建築",
+        "story": "陸奧國分寺的歷史可追溯到奈良時代。現存藥師堂由伊達政宗於 1607 年建於舊講堂遺址，是仙台代表性的桃山風格建築。"
+      },
+      "ja": {
+        "name": "陸奥国分寺薬師堂",
+        "type": "寺院史跡",
+        "subtitle": "奈良時代の寺跡に建つ桃山建築",
+        "story": "陸奥国分寺の歴史は奈良時代にさかのぼります。現在の薬師堂は伊達政宗が1607年に講堂跡へ建てたもので、仙台を代表する桃山建築です。"
+      },
+      "en": {
+        "name": "Mutsu Kokubunji Yakushido",
+        "type": "Historic temple hall",
+        "subtitle": "Momoyama architecture on a Nara-period site",
+        "story": "Mutsu Kokubunji dates back to the Nara period. Date Masamune built the surviving Yakushido Hall in 1607 on the site of an earlier lecture hall. It is a notable example of Momoyama architecture in Sendai."
+      }
+    },
+    {
+      "id": "arai",
+      "area": "wakabayashi",
+      "coordinates": [
+        140.948613,
+        38.244967
+      ],
+      "source": "https://www.city.sendai.jp/kankyo/shisetsu/memorial.html",
+      "thumbnail": "arai-thumb.webp",
+      "photos": [
+        "arai"
+      ],
+      "zh-Hant": {
+        "name": "仙台 3.11 紀念交流館",
+        "type": "震災紀念館",
+        "subtitle": "荒井站內的沿海記憶",
+        "story": "交流館設在地鐵東西線荒井站內，以展覽介紹 2011 年東日本大震災、沿海地區的生活及復原過程。由這裡可進一步了解荒濱等海岸聚落。"
+      },
+      "ja": {
+        "name": "せんだい3.11メモリアル交流館",
+        "type": "震災伝承施設",
+        "subtitle": "荒井駅から伝える沿岸部の記憶",
+        "story": "地下鉄東西線の荒井駅舎内にあり、2011年の東日本大震災、沿岸部の暮らし、復旧・復興の歩みを展示で伝えています。荒浜など海辺の各地区を知る入口です。"
+      },
+      "en": {
+        "name": "Sendai 3.11 Memorial Community Center",
+        "type": "Earthquake memorial",
+        "subtitle": "Coastal memories inside Arai Station",
+        "story": "Inside Arai subway station, the center presents the 2011 Great East Japan Earthquake, everyday life on the coast and the recovery that followed. It is a starting point for learning about Arahama and nearby communities."
+      }
+    },
+    {
+      "id": "arahama",
+      "area": "wakabayashi",
+      "coordinates": [
+        140.980564,
+        38.222338
+      ],
+      "source": "https://www.city.sendai.jp/kankyo/shisetsu/ruin_arahama_elementaryschool.html",
+      "thumbnail": "arahama-thumb.webp",
+      "photos": [
+        "arahama",
+        "arahama-alt-1"
+      ],
+      "zh-Hant": {
+        "name": "震災遺構・荒濱小學",
+        "type": "震災遺構",
+        "subtitle": "留在海岸平原的校舍",
+        "story": "2011 年東日本大震災時，海嘯淹到荒濱小學二樓，師生與居民曾在校舍內避難。仙台市保存受損的建築，透過展覽記錄地方生活、當日的避難經驗與防災教訓。"
+      },
+      "ja": {
+        "name": "震災遺構 仙台市立荒浜小学校",
+        "type": "震災遺構",
+        "subtitle": "海岸平野に残る校舎",
+        "story": "2011年の東日本大震災で津波が校舎の2階まで達し、児童や教職員、住民が建物に避難しました。被災した校舎は保存され、地域の暮らしや当日の避難、防災の教訓を伝えています。"
+      },
+      "en": {
+        "name": "Earthquake Ruins: Arahama Elementary School",
+        "type": "Earthquake heritage site",
+        "subtitle": "A school preserved on the coastal plain",
+        "story": "During the 2011 Great East Japan Earthquake, the tsunami reached the second floor as pupils, staff and residents sheltered in the school. The city preserved the damaged building to document local life, evacuation and lessons for disaster preparedness."
+      }
+    },
+    {
+      "id": "yagiyama",
+      "area": "taihaku",
+      "coordinates": [
+        140.842676,
+        38.243557
+      ],
+      "source": "https://www.city.sendai.jp/zoo/",
+      "thumbnail": "yagiyama-thumb.webp",
+      "photos": [
+        "yagiyama"
+      ],
+      "zh-Hant": {
+        "name": "八木山動物公園",
+        "type": "動物園",
+        "subtitle": "太白區山丘上的動物棲地",
+        "story": "動物園坐落在八木山的坡地。園路順著高低起伏連接各展區，可比較草原與寒地等不同環境中的動物及其棲地。"
+      },
+      "ja": {
+        "name": "八木山動物公園",
+        "type": "動物園",
+        "subtitle": "太白区の丘で動物のすみかを知る",
+        "story": "八木山の斜面に広がり、起伏のある園路が展示エリアを結びます。草原や寒い地域など、異なる環境にすむ動物とその生息地を比べられます。"
+      },
+      "en": {
+        "name": "Yagiyama Zoological Park",
+        "type": "Zoo",
+        "subtitle": "Animal habitats on a Taihaku hillside",
+        "story": "Paths follow the slopes of Yagiyama between exhibits. The route gives visitors a chance to compare animals and habitats from environments such as grasslands and colder regions."
+      }
+    },
+    {
+      "id": "rairei",
+      "area": "taihaku",
+      "coordinates": [
+        140.728337,
+        38.225194
+      ],
+      "source": "https://visitmiyagi.com/articles/rairaikyo-gorge/",
+      "thumbnail": "rairei-thumb.webp",
+      "photos": [
+        "rairei"
+      ],
+      "zh-Hant": {
+        "name": "磊磊峽",
+        "type": "河川峽谷",
+        "subtitle": "名取川切開的秋保岩壁",
+        "story": "名取川在秋保溫泉一帶切出狹窄峽谷。從覗橋附近望下去，可看見水流穿過大塊岩壁。沿著峽谷步道移動，岩層和河面的距離會隨視角改變。"
+      },
+      "ja": {
+        "name": "磊々峡",
+        "type": "渓谷",
+        "subtitle": "名取川が刻んだ秋保の岩壁",
+        "story": "名取川が秋保温泉の一角に深く狭い峡谷を刻みました。覗橋付近から見ると、大きな岩壁の間を流れる川が見えます。遊歩道を進むにつれ、岩と水面の見え方が変わります。"
+      },
+      "en": {
+        "name": "Rairaikyo Gorge",
+        "type": "River gorge",
+        "subtitle": "Rock walls carved by the Natori River",
+        "story": "The Natori River cuts a narrow gorge through Akiu Onsen. Near Nozoki Bridge, you can look down at the current between high walls of rock. Along the gorge trail, the relationship between the rocks and river shifts with the viewpoint."
+      }
+    },
+    {
+      "id": "akiu-falls",
+      "area": "taihaku",
+      "coordinates": [
+        140.602821,
+        38.274883
+      ],
+      "source": "https://bunkazai.city.sendai.jp/shiteidb/c00567.html",
+      "thumbnail": "akiu-falls-thumb.webp",
+      "photos": [
+        "akiu-falls"
+      ],
+      "zh-Hant": {
+        "name": "秋保大瀑布",
+        "type": "瀑布",
+        "subtitle": "名取川上游的落水與山林",
+        "story": "秋保大瀑布位於名取川上游，水流從岩壁向下落入深潭。高處可看見整面瀑布，林間不同視角則各有水聲與岩層，也呈現仙台市西側的山地地形。"
+      },
+      "ja": {
+        "name": "秋保大滝",
+        "type": "滝",
+        "subtitle": "名取川上流の滝と山林",
+        "story": "名取川の上流で水が岩壁から滝つぼに流れ落ちます。高い場所から滝の全体を望め、林の中では視点によって水音や岩の見え方が変わります。仙台西部の山地を代表する景観です。"
+      },
+      "en": {
+        "name": "Akiu Great Falls",
+        "type": "Waterfall",
+        "subtitle": "A forest waterfall on the upper Natori River",
+        "story": "On the upper Natori River, water drops over a rock face into a deep pool. An elevated viewpoint frames the full cascade, and the surrounding forest gives a sense of the terrain west of the city."
+      }
+    },
+    {
+      "id": "nanakita",
+      "area": "izumi",
+      "coordinates": [
+        140.880303,
+        38.31915
+      ],
+      "source": "https://nanakita-park.jp/",
+      "thumbnail": "nanakita-thumb.webp",
+      "photos": [
+        "nanakita"
+      ],
+      "zh-Hant": {
+        "name": "七北田公園",
+        "type": "河畔公園",
+        "subtitle": "七北田川旁的草地與花壇",
+        "story": "公園位於泉中央站南側，草坪、花壇與池水沿七北田川展開。從散步區走向東側的運動設施，可同時看見這片河岸如何提供休憩和運動空間。"
+      },
+      "ja": {
+        "name": "七北田公園",
+        "type": "河畔公園",
+        "subtitle": "七北田川沿いの芝生と花壇",
+        "story": "泉中央駅の南にあり、七北田川沿いに芝生、花壇、池が広がります。散策エリアから東側の運動施設まで歩くと、川辺の公園が憩いとスポーツの双方に利用されていることが分かります。"
+      },
+      "en": {
+        "name": "Nanakita Park",
+        "type": "Riverside park",
+        "subtitle": "Lawns and flowerbeds beside the Nanakita River",
+        "story": "South of Izumi-Chuo Station, lawns, flowerbeds and a pond follow the river. Walking east from the gardens brings you to the sports facilities, showing two ways the neighborhood uses its riverfront."
+      }
+    },
+    {
+      "id": "yurtec",
+      "area": "izumi",
+      "coordinates": [
+        140.881868,
+        38.31916
+      ],
+      "source": "https://www.city.sendai.jp/izumi-kuse/izumiku/shokai/profile/shisetsu.html",
+      "thumbnail": "yurtec-thumb.webp",
+      "photos": [
+        "yurtec"
+      ],
+      "zh-Hant": {
+        "name": "仙台 Yurtec 體育場",
+        "type": "球場",
+        "subtitle": "七北田公園旁的球賽看台",
+        "story": "球場位於七北田公園東側，是專為足球、橄欖球等球類運動設計的場館。環繞場地的近距離看台，是這座球場容易辨認的特色。"
+      },
+      "ja": {
+        "name": "ユアテックスタジアム仙台",
+        "type": "競技場",
+        "subtitle": "七北田公園に隣接する観客席",
+        "story": "七北田公園の東側にあり、サッカーやラグビーなどの球技を行うために造られた競技場です。ピッチの周囲に観客席が近接しているのが特徴です。"
+      },
+      "en": {
+        "name": "Yurtec Stadium Sendai",
+        "type": "Sports stadium",
+        "subtitle": "A pitch-side stadium beside Nanakita Park",
+        "story": "On the east side of Nanakita Park, this stadium was designed for football, rugby and other field sports. The stands close to the pitch are a distinctive part of its layout."
+      }
+    },
+    {
+      "id": "izumigatake",
+      "area": "izumi",
+      "coordinates": [
+        140.710018,
+        38.411529
+      ],
+      "source": "https://www.city.sendai.jp/ryokuchihozen/reiwa100sen/ichiran/100.html",
+      "thumbnail": "izumigatake-thumb.webp",
+      "photos": [
+        "izumigatake"
+      ],
+      "zh-Hant": {
+        "name": "泉岳",
+        "type": "山岳景觀",
+        "subtitle": "從泉區市街走向西北山稜",
+        "story": "泉岳位於泉區西北側。山林與開闊坡地隨海拔變化，登山路線沿不同坡面上行。從開闊處往東看，可以對照市區平原和山麓的交界。"
+      },
+      "ja": {
+        "name": "泉ヶ岳",
+        "type": "山岳景観",
+        "subtitle": "泉区の街から北西の稜線へ",
+        "story": "泉区の北西にある山です。標高とともに樹林や開けた斜面が変わり、複数の登山道がそれぞれの斜面を登ります。東側が開けた場所からは、市街地の平野と山麓の境目が見渡せます。"
+      },
+      "en": {
+        "name": "Mount Izumigatake",
+        "type": "Mountain landscape",
+        "subtitle": "From Izumi’s neighborhoods to the northwest ridge",
+        "story": "Northwest of the urban area, Izumigatake has wooded slopes, open ground and several trails. Where the view opens to the east, the foothills meet the plains of metropolitan Sendai."
+      }
+    }
+  ]
+}
