@@ -513,7 +513,7 @@ function startTour() {
   if (state.tour) { stopTour(); return; }
   stopSpeech();
   if (!currentArea()) selectArea(selectedArea().id);
-  state.tour = {phase:'stop',index:0,paused:false,last:0,elapsed:0,completed:0};
+  state.tour = {phase:'stop',index:0,paused:false,last:null,elapsed:0,completed:0};
   visit(currentArea().indices[0]);
   setMode('photo');
   ensureMap();
@@ -535,13 +535,14 @@ function stopTour(completed = false) {
 function advanceTour(now) {
   const tour = state.tour;
   if (!tour || tour.paused) return;
-  if (tour.last) tour.elapsed += Math.min(120,now - tour.last);
-  tour.last = now;
+  // 依實際時間播放，避免低畫面更新率拖慢導覽。分頁移至背景時暫停計時。
+  if (!document.hidden && tour.last !== null) tour.elapsed += Math.max(0,now - tour.last);
+  tour.last = document.hidden ? null : now;
   if (tour.phase === 'stop' && tour.elapsed >= DWELL_MS) {
     if (tour.index >= segments.length) { stopTour(true); return; }
     tour.phase = 'move';
     tour.completed += DWELL_MS;
-    tour.elapsed -= DWELL_MS;
+    tour.elapsed = 0;
     if (!reduced.matches) {
       setMode('map');
       driver?.beginTravel();
@@ -557,7 +558,8 @@ function advanceTour(now) {
       tour.phase = 'stop';
       tour.index++;
       tour.completed += travelTime;
-      tour.elapsed -= travelTime;
+      // 每站從實際抵達起完整停留，避免長時間卡頓一次跳過多站。
+      tour.elapsed = 0;
       visit(currentArea().indices[tour.index]);
       setMode('photo');
     }
@@ -571,9 +573,12 @@ function pauseTour() {
   if (!tour) return;
   tour.paused = !tour.paused;
   if (tour.paused) cancelAnimationFrame(tourFrame);
-  else { tour.last = 0; tourFrame = requestAnimationFrame(advanceTour); }
+  else { tour.last = null; tourFrame = requestAnimationFrame(advanceTour); }
   renderTour();
 }
+document.addEventListener('visibilitychange',() => {
+  if (state.tour) state.tour.last = null;
+});
 
 function renderAbout() {
   const link = (title,url) => {
